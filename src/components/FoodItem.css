@@ -1,0 +1,44 @@
+.FoodItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+/* 마우스를 올리면 살짝 커짐 */
+.FoodItem:hover {
+  transform: scale(1.02);
+}
+
+.FoodItem .content {
+  flex: 1;
+  font-weight: bold;
+  color: #444;
+}
+
+.FoodItem .calories {
+  color: #666;
+  font-size: 14px;
+  background-color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 1px solid #eee;
+}
+
+.FoodItem button {
+  cursor: pointer;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  transition: opacity 0.2s;
+}
+
+.FoodItem button:hover {
+  opacity: 0.8;
+}

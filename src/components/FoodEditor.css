@@ -1,0 +1,52 @@
+.FoodEditor {
+  width: 100%;
+}
+
+.FoodEditor h2 {
+  margin-bottom: 15px;
+  color: #1f93ff;
+  font-size: 1.2rem;
+}
+
+.FoodEditor > div {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.FoodEditor input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s; /* 부드러운 애니메이션 */
+  font-size: 14px;
+}
+
+/* 입력창 클릭 시 효과 */
+.FoodEditor input:focus {
+  border-color: #1f93ff;
+  box-shadow: 0 0 0 3px rgba(31, 147, 255, 0.1);
+}
+
+.FoodEditor button {
+  cursor: pointer;
+  width: 80px;
+  background-color: #1f93ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+/* 버튼 마우스 호버 효과 */
+.FoodEditor button:hover {
+  background-color: #1570c4;
+  transform: translateY(-2px); /* 살짝 위로 올라감 */
+}
+
+.FoodEditor button:active {
+  transform: translateY(0); /* 클릭 시 제자리 */
+}

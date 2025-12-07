@@ -1,0 +1,22 @@
+.TotalDisplay {
+  background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 10px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(142, 197, 252, 0.4);
+}
+
+.TotalDisplay h3 {
+  margin: 0 0 5px 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.TotalDisplay .total-value {
+  font-size: 32px;
+  font-weight: 800;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
